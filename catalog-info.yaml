@@ -1,0 +1,11 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: gitpull-service
+  description: git pull demo service
+  annotations:
+    github.com/project-slug: srrprasad/gitpullrepo
+spec:
+  type: service
+  owner: team-a
+  lifecycle: experimental
